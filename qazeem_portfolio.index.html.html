@@ -1,0 +1,1001 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Qazeem Abdulganiyu | Social Safeguarding Expert</title>
+<link href="https://fonts.googleapis.com/css2?family=Georgia&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal: #1F6B75;
+    --teal-dark: #154f57;
+    --teal-light: #EAF4F5;
+    --teal-mid: #2a8a96;
+    --amber: #D97706;
+    --amber-light: #FEF3C7;
+    --slate: #2D3748;
+    --slate-mid: #4A5568;
+    --slate-light: #718096;
+    --bg: #F7F9F9;
+    --white: #ffffff;
+    --card-border: #D1E8EB;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--slate);
+    line-height: 1.6;
+    font-size: 16px;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(247,249,249,0.96);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--card-border);
+    padding: 0 2rem;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 60px;
+  }
+  .nav-brand {
+    font-family: Georgia, serif;
+    font-size: 1.1rem;
+    color: var(--teal);
+    font-weight: bold;
+    letter-spacing: -0.3px;
+  }
+  .nav-links {
+    display: flex; gap: 1.8rem; list-style: none;
+  }
+  .nav-links a {
+    text-decoration: none;
+    color: var(--slate-mid);
+    font-size: 0.85rem;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    transition: color 0.2s;
+  }
+  .nav-links a:hover { color: var(--teal); }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--teal-dark) 0%, var(--teal) 50%, var(--teal-mid) 100%);
+    display: flex; align-items: center; justify-content: center;
+    padding: 80px 2rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  #hero::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.04'%3E%3Ccircle cx='30' cy='30' r='2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+  }
+  .hero-inner {
+    max-width: 860px; text-align: center; position: relative;
+  }
+  .hero-badge {
+    display: inline-block;
+    background: rgba(255,255,255,0.15);
+    border: 1px solid rgba(255,255,255,0.3);
+    color: #fff;
+    font-size: 0.78rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-name {
+    font-family: Georgia, serif;
+    font-size: clamp(2.8rem, 6vw, 4.5rem);
+    color: #fff;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 1rem;
+  }
+  .hero-title {
+    font-size: clamp(1rem, 2.5vw, 1.25rem);
+    color: rgba(255,255,255,0.85);
+    margin-bottom: 0.5rem;
+    font-weight: 400;
+  }
+  .hero-sub {
+    font-size: 0.9rem;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 2.5rem;
+    letter-spacing: 0.3px;
+  }
+  .hero-contacts {
+    display: flex; flex-wrap: wrap; gap: 0.8rem;
+    justify-content: center; margin-bottom: 2.5rem;
+  }
+  .hero-contacts a {
+    display: inline-flex; align-items: center; gap: 6px;
+    background: rgba(255,255,255,0.12);
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.83rem;
+    padding: 8px 16px;
+    border-radius: 24px;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .hero-contacts a:hover {
+    background: rgba(255,255,255,0.22);
+    transform: translateY(-1px);
+  }
+  .hero-cta {
+    display: inline-block;
+    background: var(--amber);
+    color: #fff;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 14px 36px;
+    border-radius: 30px;
+    letter-spacing: 0.3px;
+    transition: background 0.2s, transform 0.2s, box-shadow 0.2s;
+    box-shadow: 0 4px 20px rgba(217,119,6,0.35);
+  }
+  .hero-cta:hover {
+    background: #b45309;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 24px rgba(217,119,6,0.45);
+  }
+
+  /* ── IMPACT STRIP ── */
+  #impact {
+    background: var(--slate);
+    padding: 3rem 2rem;
+  }
+  .impact-inner {
+    max-width: 1000px; margin: 0 auto;
+    display: grid; grid-template-columns: repeat(auto-fit, minmax(180px,1fr));
+    gap: 2rem; text-align: center;
+  }
+  .impact-stat {}
+  .impact-number {
+    font-family: 'Courier New', monospace;
+    font-size: 2.8rem;
+    font-weight: 900;
+    color: var(--amber);
+    line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .impact-label {
+    font-size: 0.82rem;
+    color: rgba(255,255,255,0.65);
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    line-height: 1.4;
+  }
+
+  /* ── SECTIONS ── */
+  section { padding: 5rem 2rem; }
+  section:nth-child(odd) { background: var(--bg); }
+  section:nth-child(even) { background: var(--white); }
+
+  .section-inner { max-width: 960px; margin: 0 auto; }
+
+  .section-eyebrow {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 0.5rem;
+  }
+  .section-title {
+    font-family: Georgia, serif;
+    font-size: clamp(1.6rem, 3vw, 2.2rem);
+    color: var(--teal-dark);
+    margin-bottom: 0.5rem;
+    line-height: 1.2;
+  }
+  .section-intro {
+    color: var(--slate-light);
+    font-size: 0.95rem;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+  }
+
+  /* ── SUMMARY CARD ── */
+  .summary-card {
+    background: var(--teal-light);
+    border-left: 4px solid var(--teal);
+    border-radius: 8px;
+    padding: 2rem 2.5rem;
+    font-size: 0.97rem;
+    line-height: 1.8;
+    color: var(--slate);
+  }
+  .summary-card p + p { margin-top: 1rem; }
+
+  /* ── WHY HIRE ME ── */
+  .why-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    margin-top: 0.5rem;
+  }
+  .why-card {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.8rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .why-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 30px rgba(31,107,117,0.12);
+  }
+  .why-icon {
+    width: 44px; height: 44px;
+    background: var(--teal-light);
+    border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.3rem;
+    margin-bottom: 1rem;
+  }
+  .why-card h3 {
+    font-size: 1rem; font-weight: 700;
+    color: var(--teal-dark); margin-bottom: 0.5rem;
+  }
+  .why-card p { font-size: 0.88rem; color: var(--slate-mid); line-height: 1.7; }
+
+  /* ── EXPERIENCE TIMELINE ── */
+  .timeline { position: relative; padding-left: 2rem; }
+  .timeline::before {
+    content: '';
+    position: absolute; left: 6px; top: 8px; bottom: 8px;
+    width: 2px; background: var(--card-border);
+  }
+  .timeline-item {
+    position: relative; margin-bottom: 2.5rem;
+  }
+  .timeline-dot {
+    position: absolute; left: -2rem; top: 6px;
+    width: 14px; height: 14px;
+    background: var(--teal);
+    border: 3px solid var(--bg);
+    border-radius: 50%;
+  }
+  .exp-card {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.6rem 2rem;
+    transition: box-shadow 0.2s;
+  }
+  .exp-card:hover { box-shadow: 0 6px 24px rgba(31,107,117,0.1); }
+  .exp-header {
+    display: flex; justify-content: space-between;
+    align-items: flex-start; flex-wrap: wrap; gap: 0.5rem;
+    margin-bottom: 0.3rem;
+  }
+  .exp-title { font-size: 1rem; font-weight: 700; color: var(--teal-dark); }
+  .exp-date {
+    font-size: 0.78rem; color: var(--white);
+    background: var(--teal);
+    padding: 3px 10px; border-radius: 12px;
+    white-space: nowrap; font-weight: 600;
+  }
+  .exp-org { font-size: 0.85rem; color: var(--teal); font-style: italic; margin-bottom: 1rem; }
+  .exp-tag {
+    display: inline-block;
+    font-size: 0.72rem; font-weight: 600;
+    background: var(--amber-light);
+    color: var(--amber);
+    padding: 2px 8px; border-radius: 10px;
+    margin-bottom: 1rem; margin-right: 4px;
+    text-transform: uppercase; letter-spacing: 0.4px;
+  }
+  .exp-bullets { list-style: none; }
+  .exp-bullets li {
+    position: relative; padding-left: 1.2rem;
+    font-size: 0.88rem; color: var(--slate-mid);
+    line-height: 1.7; margin-bottom: 0.4rem;
+  }
+  .exp-bullets li::before {
+    content: '▸';
+    position: absolute; left: 0;
+    color: var(--teal); font-size: 0.75rem; top: 3px;
+  }
+  .exp-highlight {
+    background: var(--teal-light);
+    border-radius: 6px;
+    padding: 0.6rem 1rem;
+    font-size: 0.82rem;
+    color: var(--teal-dark);
+    font-weight: 600;
+    margin-top: 1rem;
+    display: inline-block;
+  }
+
+  /* ── SKILLS DASHBOARD ── */
+  .skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+  }
+  .skill-category {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.5rem;
+  }
+  .skill-cat-title {
+    font-size: 0.8rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 1px;
+    color: var(--teal); margin-bottom: 1rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 2px solid var(--teal-light);
+  }
+  .skill-item {
+    display: flex; justify-content: space-between;
+    align-items: center; margin-bottom: 0.8rem;
+  }
+  .skill-name { font-size: 0.85rem; color: var(--slate); font-weight: 500; }
+  .skill-bar-wrap {
+    width: 120px; height: 6px;
+    background: var(--teal-light);
+    border-radius: 3px; overflow: hidden;
+  }
+  .skill-bar {
+    height: 100%; background: var(--teal);
+    border-radius: 3px;
+    transition: width 1s ease;
+  }
+  .skill-bar.amber { background: var(--amber); }
+
+  /* ── EDUCATION ── */
+  .edu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .edu-card {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.6rem;
+    border-top: 4px solid var(--teal);
+  }
+  .edu-degree { font-size: 0.95rem; font-weight: 700; color: var(--teal-dark); margin-bottom: 0.3rem; }
+  .edu-school { font-size: 0.85rem; color: var(--teal); margin-bottom: 0.3rem; }
+  .edu-year { font-size: 0.78rem; color: var(--slate-light); }
+  .edu-note { font-size: 0.8rem; color: var(--slate-mid); margin-top: 0.6rem; line-height: 1.5; font-style: italic; }
+
+  /* ── CERTIFICATIONS ── */
+  .certs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+  }
+  .cert-card {
+    background: var(--teal-light);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 1rem 1.2rem;
+    display: flex; align-items: flex-start; gap: 0.8rem;
+  }
+  .cert-icon { font-size: 1.2rem; margin-top: 2px; flex-shrink: 0; }
+  .cert-name { font-size: 0.82rem; font-weight: 600; color: var(--teal-dark); line-height: 1.4; }
+  .cert-issuer { font-size: 0.75rem; color: var(--slate-light); margin-top: 2px; }
+
+  /* ── ACHIEVEMENTS ── */
+  .ach-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+  .ach-card {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 1.6rem;
+    border-left: 4px solid var(--amber);
+  }
+  .ach-metric {
+    font-family: 'Courier New', monospace;
+    font-size: 2rem; font-weight: 900;
+    color: var(--amber); line-height: 1;
+    margin-bottom: 0.4rem;
+  }
+  .ach-title { font-size: 0.9rem; font-weight: 700; color: var(--slate); margin-bottom: 0.3rem; }
+  .ach-desc { font-size: 0.82rem; color: var(--slate-mid); line-height: 1.6; }
+
+  /* ── CAREER GOALS ── */
+  .goals-card {
+    background: linear-gradient(135deg, var(--teal-dark), var(--teal-mid));
+    border-radius: 16px;
+    padding: 3rem;
+    color: #fff;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+  .goals-card h3 { font-size: 1.1rem; font-weight: 700; margin-bottom: 0.8rem; opacity: 0.85; }
+  .goals-card p { font-size: 0.9rem; line-height: 1.7; opacity: 0.85; }
+  .goals-card ul { list-style: none; }
+  .goals-card ul li {
+    font-size: 0.88rem; padding-left: 1.2rem;
+    position: relative; margin-bottom: 0.5rem; opacity: 0.85;
+  }
+  .goals-card ul li::before { content: '→'; position: absolute; left: 0; }
+
+  /* ── LANGUAGES ── */
+  .lang-grid {
+    display: flex; flex-wrap: wrap; gap: 1rem;
+  }
+  .lang-card {
+    background: var(--white);
+    border: 1px solid var(--card-border);
+    border-radius: 10px;
+    padding: 1rem 1.5rem;
+    text-align: center; min-width: 140px;
+  }
+  .lang-name { font-size: 1rem; font-weight: 700; color: var(--teal-dark); margin-bottom: 0.2rem; }
+  .lang-level { font-size: 0.78rem; color: var(--slate-light); }
+  .lang-dots { margin-top: 0.5rem; display: flex; gap: 4px; justify-content: center; }
+  .lang-dot {
+    width: 8px; height: 8px; border-radius: 50%;
+    background: var(--teal-light); border: 1.5px solid var(--teal);
+  }
+  .lang-dot.filled { background: var(--teal); }
+
+  /* ── CONTACT ── */
+  #contact {
+    background: var(--teal-dark);
+    padding: 5rem 2rem;
+  }
+  .contact-inner {
+    max-width: 700px; margin: 0 auto; text-align: center;
+  }
+  .contact-inner .section-eyebrow { color: rgba(255,255,255,0.6); }
+  .contact-inner .section-title { color: #fff; margin-bottom: 1rem; }
+  .contact-inner p { color: rgba(255,255,255,0.7); margin-bottom: 2rem; }
+  .contact-links {
+    display: flex; flex-wrap: wrap; gap: 1rem; justify-content: center;
+  }
+  .contact-link {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.2);
+    color: #fff; text-decoration: none;
+    padding: 12px 22px; border-radius: 28px;
+    font-size: 0.88rem; font-weight: 500;
+    transition: background 0.2s, transform 0.2s;
+  }
+  .contact-link:hover {
+    background: rgba(255,255,255,0.2);
+    transform: translateY(-2px);
+  }
+  .contact-link.primary {
+    background: var(--amber);
+    border-color: var(--amber);
+  }
+  .contact-link.primary:hover { background: #b45309; }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #111;
+    color: rgba(255,255,255,0.4);
+    text-align: center;
+    padding: 1.5rem;
+    font-size: 0.8rem;
+  }
+
+  /* ── REVEAL ANIMATION ── */
+  .reveal {
+    opacity: 0;
+    transform: translateY(24px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+  }
+  .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 640px) {
+    .nav-links { display: none; }
+    .goals-card { grid-template-columns: 1fr; }
+    .impact-number { font-size: 2.2rem; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *, .reveal { transition: none !important; animation: none !important; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-brand">Qazeem Abdulganiyu</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#why">Why Me</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#skills">Skills</a></li>
+    <li><a href="#education">Education</a></li>
+    <li><a href="#achievements">Achievements</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-inner">
+    <div class="hero-badge">Social Safeguarding Expert · Open to Consulting</div>
+    <h1 class="hero-name">Qazeem<br/>Abdulganiyu</h1>
+    <p class="hero-title">Safeguarding & Social Risk Management Specialist</p>
+    <p class="hero-sub">PSEAH &nbsp;·&nbsp; GBV Prevention & Response &nbsp;·&nbsp; GRM Design &nbsp;·&nbsp; World Bank ESF &nbsp;·&nbsp; CFM</p>
+    <div class="hero-contacts">
+      <a href="tel:+2348066975287">📞 +234 806 697 5287</a>
+      <a href="mailto:pharmsero@gmail.com">✉ pharmsero@gmail.com</a>
+      <a href="https://linkedin.com/in/qazeemabdulganiyu" target="_blank">🔗 LinkedIn</a>
+      <a href="https://wa.me/2348066975287" target="_blank">💬 WhatsApp</a>
+      <a href="#" target="_blank">📍 Abuja, Nigeria</a>
+    </div>
+    <a href="#contact" class="hero-cta">Work With Me</a>
+  </div>
+</section>
+
+<!-- IMPACT STRIP -->
+<div id="impact">
+  <div class="impact-inner">
+    <div class="impact-stat">
+      <div class="impact-number" data-target="193">0</div>
+      <div class="impact-label">PHC Facilities<br/>GRM Coverage</div>
+    </div>
+    <div class="impact-stat">
+      <div class="impact-number" data-target="400" data-suffix="+">0</div>
+      <div class="impact-label">Personnel Trained in<br/>Safeguarding & GRM</div>
+    </div>
+    <div class="impact-stat">
+      <div class="impact-number" data-target="100" data-suffix="%">0</div>
+      <div class="impact-label">Grievance Resolution<br/>Rate — Zero Escalation</div>
+    </div>
+    <div class="impact-stat">
+      <div class="impact-number" data-target="600" data-suffix="%">0</div>
+      <div class="impact-label">Increase in ANC<br/>Attendance (2020–2023)</div>
+    </div>
+    <div class="impact-stat">
+      <div class="impact-number" data-target="13" data-suffix="yrs">0</div>
+      <div class="impact-label">Professional Experience<br/>Across 2 Countries</div>
+    </div>
+  </div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Professional Summary</div>
+    <h2 class="section-title reveal">Building Safeguarding Systems<br/>That Actually Work</h2>
+    <div class="summary-card reveal">
+      <p>Safeguarding and social risk management professional with over 13 years of progressive experience across donor-funded development and health programmes in Nigeria and the United Kingdom. Specialised in PSEAH, GBV prevention and response, Grievance Redress Mechanisms, and World Bank Environmental and Social Framework (ESF) compliance — with a consistent record of building durable institutional safeguarding systems at scale.</p>
+      <p>Directly relevant experience includes designing and managing a GRM across 193 PHC facilities under a World Bank-funded programme, training over 400 state and LGA personnel in social risk identification and grievance handling, producing a nationally adopted GRM Manual and Labour Management Plan under a Federal Government of Nigeria/World Bank initiative, and leading safeguarding case management in a UK-regulated care environment. Fluent in English, Hausa, and Yoruba — with practical experience working across diverse community contexts in Northern, South-West, and South-East Nigeria.</p>
+    </div>
+  </div>
+</section>
+
+<!-- WHY HIRE ME -->
+<section id="why">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Why Hire Me</div>
+    <h2 class="section-title reveal">Key Strengths</h2>
+    <p class="section-intro reveal">What sets this profile apart in a field crowded with generalists.</p>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <div class="why-icon">🏥</div>
+        <h3>Systems Built From Zero</h3>
+        <p>Designed the GRM architecture across 193 facilities from scratch — intake, categorisation, referral, tracking, and reporting — not inherited or adapted from another organisation's template.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🌍</div>
+        <h3>Dual-Context Safeguarding</h3>
+        <p>One of very few Nigeria-based consultants combining World Bank ESF field experience with UK-regulated safeguarding practice — bridging international framework requirements and local ground realities.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">📋</div>
+        <h3>Donor-Grade Deliverables</h3>
+        <p>Produced nationally adopted GRM Manual, Labour Management Plan, and Social & Environmental Safeguards Manual compliant with World Bank ESF requirements — exactly the instruments major donors require.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">👥</div>
+        <h3>Training at Scale</h3>
+        <p>Trained 400+ personnel across state, LGA, and facility levels — designing context-specific curricula, not off-the-shelf modules — with demonstrated competency improvements and behaviour change.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🏆</div>
+        <h3>UNICEF-Recognised Results</h3>
+        <p>The programme I led safeguarding on received UNICEF recognition for best routine immunisation coverage in North Central Nigeria (2023) — a direct outcome of community trust built through the GRM.</p>
+      </div>
+      <div class="why-card reveal">
+        <div class="why-icon">🗣️</div>
+        <h3>Multi-Language Reach</h3>
+        <p>Fluent in English, Hausa, and Yoruba — enabling direct community engagement without interpreters across Northern and Southern Nigeria, and across diverse donor-facing reporting contexts.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Work Experience</div>
+    <h2 class="section-title reveal">Professional Track Record</h2>
+    <p class="section-intro reveal">Demonstrated delivery across World Bank-funded programmes, UK-regulated services, and national reform initiatives.</p>
+
+    <div class="timeline">
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title">Safeguarding & Social Risk Management Specialist</div>
+            <div class="exp-date">Aug 2022 – Present</div>
+          </div>
+          <div class="exp-org">World Bank-Funded IMPACT Project / Kwara State Primary Health Care Development Agency · Ilorin, Nigeria</div>
+          <span class="exp-tag">World Bank ESF</span>
+          <span class="exp-tag">GRM Design</span>
+          <span class="exp-tag">PSEAH</span>
+          <span class="exp-tag">GBV</span>
+          <ul class="exp-bullets">
+            <li>Designed the project Grievance Redress Mechanism from inception — establishing intake channels, case categorisation protocols, referral pathways, and resolution tracking across 193 PHC facilities.</li>
+            <li>Achieved 100% grievance resolution with zero escalation over two years, contributing to a 600% increase in antenatal care attendance (94,276 visits in 2020 → 620,925 in 2023).</li>
+            <li>Led PSEAH and GBV prevention activities — conducting social risk assessments, supporting case management and confidential referrals, and strengthening survivor-centred response practice.</li>
+            <li>Trained 36 project staff and over 400 GRM focal persons and state/LGA personnel in social risk identification, grievance handling, and PSEAH principles.</li>
+            <li>Conducted FGDs, KIIs, and community consultations to assess safeguarding risks and adapt GRM channels to local contexts, including for women, children, and persons with disability.</li>
+          </ul>
+          <div class="exp-highlight">🏆 UNICEF Recognition — Best Routine Immunisation Coverage, North Central Nigeria (2023)</div>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title">Governance, Safeguards & Systems Consultant</div>
+            <div class="exp-date">May 2025 – Mar 2026</div>
+          </div>
+          <div class="exp-org">HOPE-GOV Project — World Bank-Funded Federal Government of Nigeria Initiative · Abuja, Nigeria</div>
+          <span class="exp-tag">GRM Manual</span>
+          <span class="exp-tag">Labour Mgmt Plan</span>
+          <span class="exp-tag">ESS Manual</span>
+          <ul class="exp-bullets">
+            <li>Led development of the national Grievance Redress Mechanism Manual — defining intake, categorisation, escalation, resolution, and closure procedures adopted across multiple participating states.</li>
+            <li>Developed the Labour Management Plan and Social and Environmental Safeguards Manual in full compliance with World Bank ESF requirements.</li>
+            <li>Produced Nigeria's first National e-Waste Management Plan, contributing to environmental governance within a national public sector reform programme.</li>
+            <li>Advised on integration of safeguarding commitments into project operational documents, procurement frameworks, and partnership agreements.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title">Safeguarding Officer & Quality Improvement Advisor</div>
+            <div class="exp-date">May 2021 – Jul 2022</div>
+          </div>
+          <div class="exp-org">Awesome Healthcare Solutions · Sheffield, United Kingdom</div>
+          <span class="exp-tag">UK Care Standards</span>
+          <span class="exp-tag">Case Management</span>
+          <span class="exp-tag">Capacity Building</span>
+          <ul class="exp-bullets">
+            <li>Led safeguarding implementation across services supporting over 60 clients — managing case intake, documentation, referral, escalation, and closure in line with UK regulatory standards.</li>
+            <li>Supervised and mentored over 40 care staff in safeguarding practice, providing coaching, case consultation, and reflective supervision.</li>
+            <li>Developed and delivered safeguarding training curricula aligned with UK Care Certificate standards, improving staff competency scores.</li>
+            <li>Reduced emergency hospital admissions by 60% through a structured quality improvement intervention.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal">
+        <div class="timeline-dot"></div>
+        <div class="exp-card">
+          <div class="exp-header">
+            <div class="exp-title">Field Team Lead — Ethics & Protocol Oversight</div>
+            <div class="exp-date">Oct 2025 – Feb 2026</div>
+          </div>
+          <div class="exp-org">CDC-Funded HIV ART Impact Survey · Lagos State, Nigeria</div>
+          <span class="exp-tag">Research Ethics</span>
+          <span class="exp-tag">Informed Consent</span>
+          <ul class="exp-bullets">
+            <li>Supervised field teams of 10–13 personnel across multiple LGAs — zero protocol deviation incidents throughout.</li>
+            <li>Ensured 100% informed consent compliance, participant confidentiality, and trauma-sensitive community engagement.</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS DASHBOARD -->
+<section id="skills">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Skills Dashboard</div>
+    <h2 class="section-title reveal">Technical Competencies</h2>
+    <div class="skills-grid">
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">Safeguarding & PSEA</div>
+        <div class="skill-item"><span class="skill-name">PSEAH Implementation</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:95%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">GBV Prevention & Response</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Survivor-Centred Case Mgmt</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Safeguarding Risk Assessment</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">GRM & CFM Systems</div>
+        <div class="skill-item"><span class="skill-name">GRM Design & Architecture</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:96%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Complaints & Feedback Mgmt</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Grievance Tracking & Reporting</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:93%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Hotline & Channel Design</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:80%"></div></div></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">World Bank ESF & Instruments</div>
+        <div class="skill-item"><span class="skill-name">ESF Compliance</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Labour Management Planning</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Stakeholder Engagement</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Social Risk Screening</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:85%"></div></div></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">Training & Capacity Building</div>
+        <div class="skill-item"><span class="skill-name">Curriculum Design</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">In-Person Facilitation</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:92%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Virtual / Online Training</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:80%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Needs Assessment</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:85%"></div></div></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">Community Engagement</div>
+        <div class="skill-item"><span class="skill-name">FGDs & KIIs</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:92%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">SBCC Design</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:82%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Multi-stakeholder Coordination</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:90%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Indigenous Community Engagement</span><div class="skill-bar-wrap"><div class="skill-bar" style="width:78%"></div></div></div>
+      </div>
+
+      <div class="skill-category reveal">
+        <div class="skill-cat-title">Research & M&E</div>
+        <div class="skill-item"><span class="skill-name">Monitoring & Evaluation</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:85%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Qualitative Research Methods</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:88%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Safeguarding Reporting</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:92%"></div></div></div>
+        <div class="skill-item"><span class="skill-name">Policy Analysis</span><div class="skill-bar-wrap"><div class="skill-bar amber" style="width:82%"></div></div></div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Projects & Achievements</div>
+    <h2 class="section-title reveal">Results That Speak</h2>
+    <div class="ach-grid">
+      <div class="ach-card reveal">
+        <div class="ach-metric">600%</div>
+        <div class="ach-title">ANC Attendance Surge</div>
+        <div class="ach-desc">Antenatal care visits rose from 94,276 (2020) to 620,925 (2023) across 193 IMPACT Project facilities — directly linked to community trust built through the GRM.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-metric">100%</div>
+        <div class="ach-title">Grievance Resolution</div>
+        <div class="ach-desc">Zero escalated grievances over two years across 193 facilities — a record achieved through robust categorisation, timely referral, and structured follow-through.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-metric">60%</div>
+        <div class="ach-title">Fewer Emergency Admissions</div>
+        <div class="ach-desc">Reduced emergency hospital admissions for 60+ service users in Sheffield through a structured QI intervention addressing medication management and early risk identification.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-metric">🏆</div>
+        <div class="ach-title">UNICEF Recognition</div>
+        <div class="ach-desc">Best Routine Immunisation Coverage, North Central Nigeria (2023) — awarded to the IMPACT Project programme that Qazeem led safeguarding for.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-metric">📘</div>
+        <div class="ach-title">Peer-Reviewed Publication</div>
+        <div class="ach-desc">Alfa, J., Amlogu, A., Abdulganiyu, Q., & Lawal, I. (2026). Evaluating Pharmaceutical Compounding Practices in Nigeria. British Journal of Healthcare & Medical Research, 13(02), 278–294.</div>
+      </div>
+      <div class="ach-card reveal">
+        <div class="ach-metric">📄</div>
+        <div class="ach-title">National GRM Manual</div>
+        <div class="ach-desc">Authored the national Grievance Redress Mechanism Manual adopted across multiple Nigerian states under the World Bank HOPE-GOV initiative.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Education</div>
+    <h2 class="section-title reveal">Academic Credentials</h2>
+    <div class="edu-grid">
+      <div class="edu-card reveal">
+        <div class="edu-degree">Master of Public Health (MPH)</div>
+        <div class="edu-school">University of Sheffield, United Kingdom</div>
+        <div class="edu-year">2019 – 2020 · International Development Track</div>
+        <div class="edu-note">Dissertation: Peacebuilding activities of international NGOs in Rwanda and Nigeria's Middle Belt — root causes of violent conflict.</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-degree">PG Public Health Residency (Part 2)</div>
+        <div class="edu-school">West African Postgraduate College of Pharmacists (WAPCP)</div>
+        <div class="edu-year">Jan 2024 – Jul 2026 · Mental & Behavioural Health</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-degree">Bachelor of Pharmacy (B.Pharm)</div>
+        <div class="edu-school">University of Jos, Nigeria</div>
+        <div class="edu-year">2003 – 2010</div>
+      </div>
+      <div class="edu-card reveal">
+        <div class="edu-degree">Certificate — PDIA</div>
+        <div class="edu-school">Harvard University</div>
+        <div class="edu-year">Feb – Jun 2017 · Problem-Driven Iterative Adaptation</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CERTIFICATIONS -->
+<section id="certifications">
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Certifications</div>
+    <h2 class="section-title reveal">Professional Development</h2>
+    <div class="certs-grid">
+      <div class="cert-card reveal"><div class="cert-icon">🛡️</div><div><div class="cert-name">GBV / SEA / SH Prevention & Response</div><div class="cert-issuer">World Bank</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🌱</div><div><div class="cert-name">Environmental & Social Framework (ESF)</div><div class="cert-issuer">World Bank</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🧑‍⚕️</div><div><div class="cert-name">Safeguarding of Adults & Children</div><div class="cert-issuer">UK Care Certificate Standard</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">📊</div><div><div class="cert-name">Monitoring & Evaluation for Health</div><div class="cert-issuer">World Bank</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🔬</div><div><div class="cert-name">Human Subjects Research</div><div class="cert-issuer">CITI Program</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">💊</div><div><div class="cert-name">Good Clinical Practice (GCP)</div><div class="cert-issuer">CITI Program</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">📝</div><div><div class="cert-name">Responsible Conduct of Research</div><div class="cert-issuer">CITI Program</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">🚚</div><div><div class="cert-name">Logistics Management</div><div class="cert-issuer">USAID / JSI</div></div></div>
+      <div class="cert-card reveal"><div class="cert-icon">💰</div><div><div class="cert-name">Fund Raising Management</div><div class="cert-issuer">Indiana University Lilly School</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- LANGUAGES -->
+<section>
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Languages</div>
+    <h2 class="section-title reveal">Communication Reach</h2>
+    <div class="lang-grid">
+      <div class="lang-card reveal">
+        <div class="lang-name">English</div>
+        <div class="lang-level">Full Professional</div>
+        <div class="lang-dots">
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+        </div>
+      </div>
+      <div class="lang-card reveal">
+        <div class="lang-name">Yoruba</div>
+        <div class="lang-level">Native / Bilingual</div>
+        <div class="lang-dots">
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+        </div>
+      </div>
+      <div class="lang-card reveal">
+        <div class="lang-name">Hausa</div>
+        <div class="lang-level">Full Professional</div>
+        <div class="lang-dots">
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div><div class="lang-dot"></div>
+        </div>
+      </div>
+      <div class="lang-card reveal">
+        <div class="lang-name">Arabic</div>
+        <div class="lang-level">Limited Working</div>
+        <div class="lang-dots">
+          <div class="lang-dot filled"></div><div class="lang-dot filled"></div>
+          <div class="lang-dot"></div><div class="lang-dot"></div><div class="lang-dot"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAREER GOALS -->
+<section>
+  <div class="section-inner">
+    <div class="section-eyebrow reveal">Career Goals</div>
+    <h2 class="section-title reveal">Where I'm Headed</h2>
+    <div class="goals-card reveal">
+      <div>
+        <h3>Immediate Focus</h3>
+        <p>Deepening expertise in UNICEF and multilateral donor safeguarding frameworks — contributing to technically rigorous, context-sensitive SES instruments across Sub-Saharan Africa and beyond.</p>
+      </div>
+      <div>
+        <h3>Looking Ahead</h3>
+        <ul>
+          <li>Lead Safeguarding Expert on LTAS and long-term donor-funded programmes</li>
+          <li>Expand ESIA and ESMF authorship experience across WASH, Health, and Education sectors</li>
+          <li>Build a recognised practice in CFM system design for humanitarian and development contexts</li>
+          <li>Contribute to safeguarding policy development at national and regional level</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-inner">
+    <div class="section-eyebrow">Get In Touch</div>
+    <h2 class="section-title">Ready to Work Together?</h2>
+    <p>Available for remote, field-based, and short-term consulting engagements globally. Open to LTAS arrangements, institutional contracts, and project-based assignments across SSA and beyond.</p>
+    <div class="contact-links">
+      <a href="mailto:pharmsero@gmail.com" class="contact-link primary">✉ pharmsero@gmail.com</a>
+      <a href="tel:+2348066975287" class="contact-link">📞 +234 806 697 5287</a>
+      <a href="https://wa.me/2348066975287" target="_blank" class="contact-link">💬 WhatsApp</a>
+      <a href="https://linkedin.com/in/qazeemabdulganiyu" target="_blank" class="contact-link">🔗 LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Qazeem Abdulganiyu · Safeguarding & Social Risk Management Expert · Abuja, Nigeria</p>
+</footer>
+
+<script>
+  // ── SCROLL REVEAL ──
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach((entry, i) => {
+      if (entry.isIntersecting) {
+        setTimeout(() => entry.target.classList.add('visible'), i * 60);
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+
+  // ── COUNTER ANIMATION ──
+  function animateCounter(el) {
+    const target = parseInt(el.dataset.target);
+    const suffix = el.dataset.suffix || '';
+    const duration = 1800;
+    const step = target / (duration / 16);
+    let current = 0;
+    const timer = setInterval(() => {
+      current += step;
+      if (current >= target) {
+        current = target;
+        clearInterval(timer);
+      }
+      el.textContent = Math.floor(current) + suffix;
+    }, 16);
+  }
+
+  const impactObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        document.querySelectorAll('.impact-number').forEach(animateCounter);
+        impactObserver.disconnect();
+      }
+    });
+  }, { threshold: 0.3 });
+  impactObserver.observe(document.getElementById('impact'));
+</script>
+
+</body>
+</html>
